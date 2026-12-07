@@ -1,6 +1,6 @@
 <div align="center">
     <h1>Víctor Zamorano 🐣</h1>
-    <p>Full stack developer</p>
+    <p>Tec. Universitario en Programación Computacional</p>
 </div>
 <br>
 <div align="center">
